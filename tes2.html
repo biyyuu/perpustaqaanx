@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Best Borrowed Scroll</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+      }
+
+      /* SECTION TITLE */
+      .section-title {
+        font-size: 20px;
+        font-weight: bold;
+        color: orangered;
+        display: flex;
+        align-items: center;
+        margin-bottom: 20px;
+      }
+      .section-title i {
+        margin-right: 10px;
+      }
+
+      /* BOOK LIST */
+      .book-list {
+        display: flex;
+        flex-direction: row; /* biar sejajar ke kanan */
+        gap: 20px; /* jarak antar card */
+        overflow-x: auto; /* bisa scroll horizontal */
+        padding-bottom: 10px;
+        scrollbar-width: thin; /* firefox */
+      }
+
+      .book-list::-webkit-scrollbar {
+        height: 8px; /* scrollbar horizontal */
+      }
+      .book-list::-webkit-scrollbar-thumb {
+        background: orangered;
+        border-radius: 10px;
+      }
+
+      /* BOOK CARD */
+      .book-card {
+        border: 1px solid #ff6600;
+        border-radius: 10px;
+        padding: 15px;
+        width: 180px;
+        min-width: 180px; /* penting biar card ga mengecil */
+        text-align: center;
+        background: #fff;
+        flex-shrink: 0; /* biar gak dipaksa mengecil */
+      }
+
+      .book-card img {
+        width: 100%;
+        border-radius: 8px;
+      }
+
+      .book-title {
+        font-weight: bold;
+        margin-top: 10px;
+      }
+
+      .book-author {
+        font-size: 14px;
+        color: gray;
+        margin-bottom: 10px;
+      }
+
+      .borrow-btn {
+        background: orangered;
+        color: white;
+        border: none;
+        padding: 10px;
+        border-radius: 5px;
+        font-weight: bold;
+        cursor: pointer;
+        width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- TITLE -->
+    <div class="section-title"><i>👤</i> BEST BORROWED!</div>
+
+    <!-- BOOK LIST -->
+    <div class="book-list">
+      <div class="book-card">
+        <img src="3.jpg" alt="Madilog" />
+        <div class="book-title">MADILOG</div>
+        <div class="book-author">by : Tan Malaka</div>
+        <button class="borrow-btn">BORROW</button>
+      </div>
+
+      <div class="book-card">
+        <img src="3.jpg" alt="Madilog" />
+        <div class="book-title">MADILOG</div>
+        <div class="book-author">by : Tan Malaka</div>
+        <button class="borrow-btn">BORROW</button>
+      </div>
+
+      <div class="book-card">
+        <img src="3.jpg" alt="Madilog" />
+        <div class="book-title">MADILOG</div>
+        <div class="book-author">by : Tan Malaka</div>
+        <button class="borrow-btn">BORROW</button>
+      </div>
+
+      <div class="book-card">
+        <img src="3.jpg" alt="Madilog" />
+        <div class="book-title">MADILOG</div>
+        <div class="book-author">by : Tan Malaka</div>
+        <button class="borrow-btn">BORROW</button>
+      </div>
+    </div>
+  </body>
+</html>

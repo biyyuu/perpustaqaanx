@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kenapa Harus Literasi?</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin: 0;
+        padding: 0;
+        background: #fff;
+        color: #333;
+      }
+
+      /* Title */
+      .title {
+        margin-top: 40px;
+        font-size: 28px;
+        font-weight: lighter;
+        letter-spacing: 1px;
+        color: orangered;
+      }
+      .title span {
+        color: orangered;
+        font-style: italic;
+        font-weight: bold;
+      }
+
+      /* Card Container */
+      .card-container {
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 30px;
+        margin: 40px 0;
+        flex-wrap: wrap;
+      }
+
+      /* Card Base */
+      .card {
+        width: 320px;
+        border-radius: 6px;
+        padding: 20px;
+        text-align: left;
+        box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      /* Literasi Card */
+      .card.literasi {
+        background: orangered;
+        color: white;
+      }
+      .card.literasi h2 {
+        margin-bottom: 15px;
+      }
+
+      /* No Literasi Card */
+      .card.no-literasi {
+        background: white;
+        border: 1px solid #eee;
+        color: orangered;
+      }
+      .card.no-literasi h2 span {
+        font-weight: bold;
+        color: orangered;
+      }
+
+      /* Ordered List */
+      .card ol {
+        padding-left: 20px;
+      }
+      .card li {
+        margin-bottom: 10px;
+        font-size: 14px;
+      }
+
+      /* Footer Text */
+      .footer-text {
+        margin: 40px 0;
+        font-size: 26px;
+        color: orangered;
+        font-weight: bold;
+      }
+      .footer-text span {
+        font-size: 32px;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Judul -->
+    <h1 class="title">KENAPA HARUS <span> LITERASI? </span></h1>
+
+    <!-- Card Container -->
+    <div class="card-container">
+      <!-- Card Literasi -->
+      <div class="card literasi">
+        <h2>KALO KAMU LITERASI..</h2>
+        <ol>
+          <li>
+            <b>Wawasan Luas</b> <br />
+            lebih ngerti isu-isu dunia, budaya, dan pengetahuan umum.
+          </li>
+          <li>
+            <b>Pola Pikir Kritis</b> <br />
+            nggak gampang termakan hoaks atau info palsu.
+          </li>
+          <li>
+            <b>Komunikasi Lebih Baik</b> <br />
+            kaya kosakata, gampang nyampein ide.
+          </li>
+          <li>
+            <b>Peluang Lebih Besar</b> <br />
+            literasi tinggi biasanya bikin orang lebih gampang sukses di
+            pendidikan & karir.
+          </li>
+          <li>
+            <b>Empati & Toleransi</b> <br />
+            karena terbiasa baca berbagai sudut pandang, jadi lebih terbuka sama
+            orang lain.
+          </li>
+        </ol>
+      </div>
+
+      <!-- Card Tidak Literasi -->
+      <div class="card no-literasi">
+        <h2>KALO KAMU <span>ENGGA</span> LITERASI..</h2>
+        <ol>
+          <li>
+            <b>Wawasan Sempit</b> <br />
+            gampang salah paham atau percaya info asal-asalan.
+          </li>
+          <li>
+            <b>Mudah Terpengaruh Hoaks</b> <br />
+            nggak terbiasa ngecek sumber.
+          </li>
+          <li>
+            <b>Sulit Berkomunikasi</b> <br />
+            kosa kata terbatas, susah nyampein pilihan dengan jelas.
+          </li>
+          <li>
+            <b>Peluang Terbatas</b> <br />
+            susah bersaing di sekolah, kerja, atau lingkungan yang butuh
+            pemahaman luas.
+          </li>
+          <li>
+            <b>Kurang Peka Sosial</b> <br />
+            susah ngerti sudut pandang lain, gampang nge-judge orang.
+          </li>
+        </ol>
+      </div>
+    </div>
+
+    <!-- Footer Text -->
+    <h2 class="footer-text">
+      MAKANYA YUK LITERASI DI <br />
+      <span>Perpustaqa’an</span>
+    </h2>
+  </body>
+</html>
